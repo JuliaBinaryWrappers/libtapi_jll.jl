@@ -1,4 +1,4 @@
-version = "1300.6.1"
+version = "1300.6.2"
 format_version = "1.0"
 name = "libtapi"
 julia_compat = "1.6.3"
@@ -11,11 +11,11 @@ lazy = "false"
 src_version = "1300.6.5"
 
     [builds.artifact]
-    treehash = "sha1:9b08fd4d96507b1abc4b2045282aa5fbce9ad847"
+    treehash = "sha1:4bf2aad297e745bb69895c015c9d2da99455faf4"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:f554d092355d1fed74c86a204e008c761f0c6a4f32f85ebde23bb9b5d20cacac"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi.v1300.6.1.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:d1c66a9217b5d42d07a88743f727692e42078205a0fd0c5893db5aa9dc37c68c"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.x86_64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "LICENSE.APPLE-LIBTAPI.txt"
@@ -37,18 +37,18 @@ src_version = "1300.6.5"
     deps = ["Zlib_jll.libz"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:75ce97a19d0b6804955a4c9eb2fedaa07b0d50aa"
+    treehash = "sha1:0f009c06690ab5e7a431423f94e772b4a1fc7120"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:64c76878e8e2c3c50456b3861e01355a0e036b64a990de00131724bc4782d67f"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-extract_log.v1300.6.1.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:f4b874a838c2084d72e8558016f50083698d5c3b50156090632304deb2a1ef08"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.x86_64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:bea354320d6bad6a5d00fd894868820c4fa4c5e9"
+    treehash = "sha1:e77d43e41217c15953cd63e70c436d9deb10e3ed"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:153dfb2996fda1508505d15672d1b3b499b0505afbfb494a57d7e28a59d1541c"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-build_log.v1300.6.1.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:6e6dbcde8c4ebf156111d8a98c42ce23b64249925a64779bc8ece4b85e27bc18"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.x86_64-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:b8c5ac40267aa5f6004dd38cc2b2cd84f2d9d555"
@@ -67,11 +67,11 @@ lazy = "false"
 src_version = "1300.6.5"
 
     [builds.artifact]
-    treehash = "sha1:8fb8c971e838e70ab9e319e18ddef38f06da0785"
+    treehash = "sha1:c6eb5eb8861b74624637256bbe97ae3db5da8d58"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:8ee99f48c3f76c7a00a8bde889dbf256a1f5575d5ac32e3b682a3731190c7884"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi.v1300.6.1.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:c8f4eef0542170be178043816eb2608348533459b0f0a3ab0c1dd3e17f0e341e"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "LICENSE.APPLE-LIBTAPI.txt"
@@ -90,21 +90,77 @@ src_version = "1300.6.5"
     name = "libtapi"
     soname = "libtapi.so.12git"
     system_deps = ["c", "dl", "gcc_s", "m", "pthread", "rt", "stdc++"]
-    deps = []
+    deps = ["Zlib_jll.libz"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:57e19319601aecc60fc74385b8fbc9a182074765"
+    treehash = "sha1:d6a2d46dab4e4a0b50a7720c511697527d217e2d"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:3763addd509531048e3223746bebb0d278fc30f73ea98313b351c4d94b0caf82"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-extract_log.v1300.6.1.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:a3883dd5fad80507e94b08a06d68f2d6f8029eca906481f70cdbd210f9940cba"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:7fb7a3ec1f1a69a63aab7244c2ca3e37ebc96c34"
+    treehash = "sha1:f623f7592da19edecd2975790fe2ce92d09d7c79"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:b25ab83b826ddb778421ca13d68d5926e72cab7b12c7a396e0845fd2effdafed"
-        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-build_log.v1300.6.1.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:aa39f41e76f7e8e75d16b3cce05856fee580a6fda72396955648b5f185af0009"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:b8c5ac40267aa5f6004dd38cc2b2cd84f2d9d555"
+    url = "https://github.com/tpoechtrager/apple-libtapi"
+
+    [builds.callback_defs]
+
+    [[builds.deps]]
+    name = "Zlib_jll"
+    compat = "1.2"
+    uuid = "83775a58-1f1d-513f-b197-d71354ab007a"
+[[builds]]
+name = "libtapi"
+platform = "aarch64-apple-darwin20"
+lazy = "false"
+src_version = "1300.6.5"
+
+    [builds.artifact]
+    treehash = "sha1:1ec6ebb61c4cfca9303251862eb73a06f3f69bf1"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:105052a1d16d7fc25be378dd811eb37f0ea027ceb24ec5df9726a106d5a3f5f9"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.licenses]]
+    filename = "LICENSE.APPLE-LIBTAPI.txt"
+    license_type = "NCSA"
+    license_text = """==============================================================================\ntapi License\n==============================================================================\nUniversity of Illinois/NCSA\nOpen Source License\n\nCopyright (c) 2011-2016 by the contributors listed in CREDITS.TXT\nAll rights reserved.\n\nDeveloped by:\n\n    LLVM Team\n\n    University of Illinois at Urbana-Champaign\n\n    http://llvm.org\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal with\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimers.\n\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimers in the\n      documentation and/or other materials provided with the distribution.\n\n    * Neither the names of the LLVM Team, University of Illinois at\n      Urbana-Champaign, nor the names of its contributors may be used to\n      endorse or promote products derived from this Software without specific\n      prior written permission.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE\nCONTRIBUTORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS WITH THE\nSOFTWARE.\n\n==============================================================================\nThe lld software contains code written by third parties.  Such software will\nhave its own individual LICENSE.TXT file in the directory in which it appears.\nThis file will describe the copyrights, license, and restrictions which apply\nto that code.\n\nThe disclaimer of warranty in the University of Illinois Open Source License\napplies to all code in the lld Distribution, and nothing in any of the\nother licenses gives permission to use the names of the LLVM Team or the\nUniversity of Illinois to endorse or promote products derived from this\nSoftware.\n\nThe following pieces of software have additional or alternate copyrights,\nlicenses, and/or restrictions:\n\nProgram             Directory\n-------             ---------\n<none yet>\n"""
+    [[builds.licenses]]
+    filename = "LICENSE.LLVM.txt"
+    license_type = "NCSA"
+    license_text = """==============================================================================\nLLVM Release License\n==============================================================================\nUniversity of Illinois/NCSA\nOpen Source License\n\nCopyright (c) 2003-2017 University of Illinois at Urbana-Champaign.\nAll rights reserved.\n\nDeveloped by:\n\n    LLVM Team\n\n    University of Illinois at Urbana-Champaign\n\n    http://llvm.org\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal with\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\n\n    * Redistributions of source code must retain the above copyright notice,\n      this list of conditions and the following disclaimers.\n\n    * Redistributions in binary form must reproduce the above copyright notice,\n      this list of conditions and the following disclaimers in the\n      documentation and/or other materials provided with the distribution.\n\n    * Neither the names of the LLVM Team, University of Illinois at\n      Urbana-Champaign, nor the names of its contributors may be used to\n      endorse or promote products derived from this Software without specific\n      prior written permission.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE\nCONTRIBUTORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS WITH THE\nSOFTWARE.\n\n==============================================================================\nCopyrights and Licenses for Third Party Software Distributed with LLVM:\n==============================================================================\nThe LLVM software contains code written by third parties.  Such software will\nhave its own individual LICENSE.TXT file in the directory in which it appears.\nThis file will describe the copyrights, license, and restrictions which apply\nto that code.\n\nThe disclaimer of warranty in the University of Illinois Open Source License\napplies to all code in the LLVM Distribution, and nothing in any of the\nother licenses gives permission to use the names of the LLVM Team or the\nUniversity of Illinois to endorse or promote products derived from this\nSoftware.\n\nThe following pieces of software have additional or alternate copyrights,\nlicenses, and/or restrictions:\n\nProgram             Directory\n-------             ---------\nGoogle Test         llvm/utils/unittest/googletest\nOpenBSD regex       llvm/lib/Support/{reg*, COPYRIGHT.regex}\npyyaml tests        llvm/test/YAMLParser/{*.data, LICENSE.TXT}\nARM contributions   llvm/lib/Target/ARM/LICENSE.TXT\nmd5 contributions   llvm/lib/Support/MD5.cpp llvm/include/llvm/Support/MD5.h\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libtapi.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libtapi"
+    soname = "@rpath/libtapi.dylib"
+    system_deps = ["System", "c++"]
+    deps = ["Zlib_jll.libz"]
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e7e0e412af415f1dfb929d87360b2aeb3e0c58fa"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:fa790f9056583dfc09a9ea14d552dadc4f87f0bb9d063154d8465cf0a8ccae78"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-apple-darwin20.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:b37435f78a4d0827813b4648b5ee87982de76567"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:ab0c639e00e950686e9d214ab3d4c4309c69b7e10008d7738e570781669c5a4b"
+        url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-apple-darwin20.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:b8c5ac40267aa5f6004dd38cc2b2cd84f2d9d555"

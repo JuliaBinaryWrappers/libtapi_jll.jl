@@ -1,60 +1,89 @@
 [[libtapi]]
 arch = "aarch64"
-git-tree-sha1 = "8fb8c971e838e70ab9e319e18ddef38f06da0785"
+git-tree-sha1 = "1ec6ebb61c4cfca9303251862eb73a06f3f69bf1"
+os = "macos"
+os_version = "20.0.0"
+
+    [[libtapi.download]]
+    sha256 = "105052a1d16d7fc25be378dd811eb37f0ea027ceb24ec5df9726a106d5a3f5f9"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-apple-darwin20.tar.gz"
+[[libtapi]]
+arch = "aarch64"
+git-tree-sha1 = "c6eb5eb8861b74624637256bbe97ae3db5da8d58"
 libc = "glibc"
 os = "linux"
 
     [[libtapi.download]]
-    sha256 = "8ee99f48c3f76c7a00a8bde889dbf256a1f5575d5ac32e3b682a3731190c7884"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi.v1300.6.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "c8f4eef0542170be178043816eb2608348533459b0f0a3ab0c1dd3e17f0e341e"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.aarch64-linux-gnu.tar.gz"
 [[libtapi]]
 arch = "x86_64"
-git-tree-sha1 = "9b08fd4d96507b1abc4b2045282aa5fbce9ad847"
+git-tree-sha1 = "4bf2aad297e745bb69895c015c9d2da99455faf4"
 libc = "glibc"
 os = "linux"
 
     [[libtapi.download]]
-    sha256 = "f554d092355d1fed74c86a204e008c761f0c6a4f32f85ebde23bb9b5d20cacac"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi.v1300.6.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "d1c66a9217b5d42d07a88743f727692e42078205a0fd0c5893db5aa9dc37c68c"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi.v1300.6.2.x86_64-linux-gnu.tar.gz"
 
 [[libtapi-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "7fb7a3ec1f1a69a63aab7244c2ca3e37ebc96c34"
+git-tree-sha1 = "b37435f78a4d0827813b4648b5ee87982de76567"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[libtapi-build_log.download]]
+    sha256 = "ab0c639e00e950686e9d214ab3d4c4309c69b7e10008d7738e570781669c5a4b"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-apple-darwin20.tar.gz"
+[[libtapi-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "f623f7592da19edecd2975790fe2ce92d09d7c79"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[libtapi-build_log.download]]
-    sha256 = "b25ab83b826ddb778421ca13d68d5926e72cab7b12c7a396e0845fd2effdafed"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-build_log.v1300.6.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "aa39f41e76f7e8e75d16b3cce05856fee580a6fda72396955648b5f185af0009"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.aarch64-linux-gnu.tar.gz"
 [[libtapi-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "bea354320d6bad6a5d00fd894868820c4fa4c5e9"
+git-tree-sha1 = "e77d43e41217c15953cd63e70c436d9deb10e3ed"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[libtapi-build_log.download]]
-    sha256 = "153dfb2996fda1508505d15672d1b3b499b0505afbfb494a57d7e28a59d1541c"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-build_log.v1300.6.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "6e6dbcde8c4ebf156111d8a98c42ce23b64249925a64779bc8ece4b85e27bc18"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-build_log.v1300.6.2.x86_64-linux-gnu.tar.gz"
 
 [[libtapi-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "57e19319601aecc60fc74385b8fbc9a182074765"
+git-tree-sha1 = "e7e0e412af415f1dfb929d87360b2aeb3e0c58fa"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[libtapi-extract_log.download]]
+    sha256 = "fa790f9056583dfc09a9ea14d552dadc4f87f0bb9d063154d8465cf0a8ccae78"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-apple-darwin20.tar.gz"
+[[libtapi-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "d6a2d46dab4e4a0b50a7720c511697527d217e2d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[libtapi-extract_log.download]]
-    sha256 = "3763addd509531048e3223746bebb0d278fc30f73ea98313b351c4d94b0caf82"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-extract_log.v1300.6.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "a3883dd5fad80507e94b08a06d68f2d6f8029eca906481f70cdbd210f9940cba"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.aarch64-linux-gnu.tar.gz"
 [[libtapi-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "75ce97a19d0b6804955a4c9eb2fedaa07b0d50aa"
+git-tree-sha1 = "0f009c06690ab5e7a431423f94e772b4a1fc7120"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[libtapi-extract_log.download]]
-    sha256 = "64c76878e8e2c3c50456b3861e01355a0e036b64a990de00131724bc4782d67f"
-    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.1/libtapi-extract_log.v1300.6.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "f4b874a838c2084d72e8558016f50083698d5c3b50156090632304deb2a1ef08"
+    url = "https://github.com/JuliaBinaryWrappers/libtapi_jll.jl/releases/download/libtapi-v1300.6.2/libtapi-extract_log.v1300.6.2.x86_64-linux-gnu.tar.gz"
